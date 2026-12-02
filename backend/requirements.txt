@@ -3,3 +3,9 @@ uvicorn[standard]==0.34.0
 python-multipart==0.0.20
 pydantic==2.10.4
 opencv-python==4.10.0.84
+numpy==2.5.5
+ultralytics==8.4.215
+PyYAML==6.0.3
+# Untuk dukungan GPU (CUDA), install PyTorch sesuai versi CUDA dari https://pytorch.org/get-started/locally/
+torch>=2.0.0
+torchvision>=0.15.0
